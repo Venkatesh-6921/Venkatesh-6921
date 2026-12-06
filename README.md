@@ -16,7 +16,13 @@ Self-taught · Visakhapatnam, India · open to remote work
 
 ## Shipped
 
-Two packages you can install right now. Both started as my own annoyance.
+Three projects you can use right now. All started as my own annoyance.
+
+**[jobs-in](https://github.com/Venkatesh-6921/jobs-in)** — Indian government job vacancies as one open dataset and one CLI. Closing dates, vacancy counts, states and direct recruiter links, deduplicated across three sources and refreshed every day.
+
+```bash
+curl -s https://raw.githubusercontent.com/Venkatesh-6921/jobs-in/main/data/latest.json
+```
 
 **[skill-blast](https://github.com/Venkatesh-6921/skill-blast)** — one command installs 50 curated AI coding-agent skills across Claude Code, OpenCode, Cursor and four more harnesses.
 
