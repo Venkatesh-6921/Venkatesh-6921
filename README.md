@@ -18,7 +18,7 @@ Self-taught · Visakhapatnam, India · open to remote work
 
 Three projects you can use right now. All started as my own annoyance.
 
-**[jobs-in](https://github.com/Venkatesh-6921/jobs-in)** — Indian government job vacancies as one open dataset and one CLI. Closing dates, vacancy counts, states and direct recruiter links, deduplicated across three sources and refreshed every day.
+**[jobs-in](https://github.com/Venkatesh-6921/jobs-in)** — Indian government job vacancies as one open dataset and one CLI. Closing dates, vacancy counts, states and direct recruiter links, deduplicated across four sources and refreshed every day.
 
 ```bash
 curl -s https://raw.githubusercontent.com/Venkatesh-6921/jobs-in/main/data/latest.json
