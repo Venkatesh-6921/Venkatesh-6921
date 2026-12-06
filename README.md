@@ -24,6 +24,8 @@ Three projects you can use right now. All started as my own annoyance.
 curl -s https://raw.githubusercontent.com/Venkatesh-6921/jobs-in/main/data/latest.json
 ```
 
+[Browse the live list →](https://venkatesh-6921.github.io/jobs-in/)
+
 **[skill-blast](https://github.com/Venkatesh-6921/skill-blast)** — one command installs 50 curated AI coding-agent skills across Claude Code, OpenCode, Cursor and four more harnesses.
 
 ```bash
